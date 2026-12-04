@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to ABC College</h1>
+        <p>Student Portal - Your Gateway to Learning</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#student">Student Registration</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to ABC College Student Portal.</p>
+        <p>This portal provides information about courses,
+        student registration, and college activities.</p>
+    </section>
+
+    <hr>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+
+        <ul>
+            <li>Bachelor of Computer Applications</li>
+            <li>Bachelor of Technology</li>
+            <li>Bachelor of Business Administration</li>
+            <li>Bachelor of Medical Sciences</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="student">
+        <h2>Student Registration Form</h2>
+
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <br><br>
+
+            <label for="roll">Roll Number:</label>
+            <input type="text" id="roll" name="roll"
+                   placeholder="Enter roll number">
+
+            <br><br>
+
+            <label for="course">Select Course:</label>
+
+            <select id="course" name="course">
+                <option value="">Choose a course</option>
+                <option value="BCA">BCA</option>
+                <option value="BTech">B.Tech</option>
+                <option value="BBA">BBA</option>
+                <option value="Medical">Medical Sciences</option>
+            </select>
+
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="feedback">
+        <h2>Feedback Form</h2>
+
+        <form>
+            <label for="message">Your Feedback:</label>
+            <br>
+
+            <textarea id="message" name="message"
+                      rows="5" cols="40"
+                      placeholder="Write your feedback here"></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>Thank you for visiting ABC College Student Portal.</p>
+        <p>Contact: abccollege@example.com</p>
+        
+    </footer>
+
+</body>
+</html>
