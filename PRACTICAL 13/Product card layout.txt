@@ -1,0 +1,1 @@
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, Width. height and CSS box-sizing property.
