@@ -1,0 +1,1 @@
+Aim: Build a student portal interface using Bootstrap navbar, responsive navigation, forms, buttons, cards, and grid components.
